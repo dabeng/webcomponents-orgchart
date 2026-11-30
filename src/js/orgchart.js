@@ -392,9 +392,24 @@
     return filtered;
   }
 
+  function sanitizeFragment(fragment) {
+    Array.from(fragment.querySelectorAll('script')).forEach((node) => node.remove());
+    Array.from(fragment.querySelectorAll('*')).forEach((node) => {
+      Array.from(node.attributes).forEach((attr) => {
+        const name = attr.name.toLowerCase();
+        const value = attr.value.trim().toLowerCase();
+        if (name.startsWith('on') || (['href', 'src', 'xlink:href'].includes(name) && value.startsWith('javascript:'))) {
+          node.removeAttribute(attr.name);
+        }
+      });
+    });
+    return fragment;
+  }
+
   function createNodesFromHtml(html) {
     const template = getDocument().createElement('template');
     template.innerHTML = html.trim();
+    sanitizeFragment(template.content);
     return Array.from(template.content.childNodes);
   }
 
