@@ -24,3 +24,6 @@ demo/css/vendor
 # bundle files after webpack
 bundle*.js
 bundle*.js.map
+
+test/cypress/screenshots/
+test/cypress/videos/
