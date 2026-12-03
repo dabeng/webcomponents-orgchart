@@ -26,9 +26,13 @@ For classic scripts, load `src/js/orgchart.js` followed by `src/js/orgchart-elem
 
 ## Package usage
 
+```sh
+npm install @dabeng/webcomponents-orgchart
+```
+
 ```js
-import OrgChartElement, { OrgChart } from 'orgchart-webcomponents';
-import 'orgchart-webcomponents/style.css';
+import OrgChartElement, { OrgChart } from '@dabeng/webcomponents-orgchart';
+import '@dabeng/webcomponents-orgchart/style.css';
 
 const team = new OrgChartElement({ data: datasource, nodeContent: 'title' });
 document.body.append(team);
@@ -58,3 +62,13 @@ Use Node.js 24 and npm. Install with `npm ci`; `npm start` serves the demo index
 | `npm test` | All four suites; a failing suite fails the command |
 
 Browser tests need the Puppeteer browser and Cypress binary (`npx puppeteer browsers install` and `npx cypress install` if npm skipped their install scripts). Cypress uses Chrome by default; set `CYPRESS_BROWSER` to another installed Cypress-supported browser to override. Run one spec with `npm run e2e-tests -- test/cypress/e2e/local-datasource.cy.js`.
+
+## Deploy the demos
+
+Run `npm run deploy:demo` after `npm ci` from a checkout with push access to `origin`. It runs `npm run build` to assemble the static site in `demo-dist/`, then publishes it to the `gh-pages` branch without switching your working branch. After the first push, set **Settings > Pages > Deploy from a branch** to **gh-pages / (root)**. Subsequent deployments use the same command. The live site is <https://dabeng.github.io/webcomponents-orgchart/>.
+
+## Publish a package version
+
+Configure the npm package's **Trusted Publisher** for GitHub Actions: owner `dabeng`, repository `webcomponents-orgchart`, workflow filename `publish.yaml`. No npm token secret is needed. If the scoped package does not exist yet, an npm account with publish access to `@dabeng` can bootstrap it once with `npm publish --access public` before configuring the trusted publisher.
+
+For subsequent releases, run `npm version patch` (or `minor` / `major`) on a clean release branch, then `git push --follow-tags`. Pushing the resulting `vX.Y.Z` tag triggers the workflow, which checks that the tag matches the package version, runs `npm test`, and publishes the public package with provenance. Deploying the demos does not publish an npm version.

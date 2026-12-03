@@ -1,5 +1,5 @@
 {
-  "name": "orgchart-webcomponents",
+  "name": "@dabeng/webcomponents-orgchart",
   "version": "2.0.0",
   "description": "Native OrgChart as a light DOM web component.",
   "type": "commonjs",
@@ -10,19 +10,28 @@
     "./controller": "./src/js/orgchart.js"
   },
   "style": "./src/orgchart-webcomponents.css",
-  "files": ["src", "API.md"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "API.md"
+  ],
   "scripts": {
     "test": "npm run unit-tests && npm run integration-tests && npm run compatibility-tests && npm run e2e-tests",
     "unit-tests": "mocha \"test/unit/*.js\"",
     "integration-tests": "mocha \"test/integration/*.js\"",
     "compatibility-tests": "mocha \"test/compatibility/*.tests.js\"",
     "e2e-tests": "node scripts/e2e.cjs",
+    "build": "node scripts/build-demo.cjs",
+    "deploy:demo": "npm run build && gh-pages -d demo-dist --nojekyll --remove \"{demo,src,node_modules}\"",
     "start": "browser-sync start --server . --startPath /demo/ --no-open --no-ui --no-notify"
   },
   "devDependencies": {
     "browser-sync": "^3.0.4",
     "chai": "^6.3.0",
     "cypress": "^16.2.0",
+    "gh-pages": "^6.3.0",
     "jsdom": "^30.1.2",
     "jsdom-global": "^3.0.2",
     "mocha": "^12.0.3",
@@ -36,7 +45,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dabeng/OrgChart-Webcomponents.git"
+    "url": "git+https://github.com/dabeng/webcomponents-orgchart.git"
   },
   "keywords": [
     "web components",
@@ -48,7 +57,7 @@
   "author": "dabeng",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/dabeng/OrgChart-Webcomponents/issues"
+    "url": "https://github.com/dabeng/webcomponents-orgchart/issues"
   },
-  "homepage": "https://github.com/dabeng/OrgChart-Webcomponents#readme"
+  "homepage": "https://dabeng.github.io/webcomponents-orgchart/"
 }
