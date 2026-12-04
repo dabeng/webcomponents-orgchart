@@ -51,7 +51,7 @@ See the [API reference](API.md) for all datasource formats, options, methods, re
 
 ## Development
 
-Use Node.js 24 and npm. Install with `npm ci`; `npm start` serves the demo index. No build is needed for either the library or the demos.
+Use Node.js 24 and npm. Install with `npm ci`; `npm start` serves the demo explorer. Its searchable directory selects an interactive preview and the original example source; **Open demo** opens the standalone page and the URL hash links to the selected example. No build is needed for either the library or the demos.
 
 | Command | Coverage |
 | --- | --- |
