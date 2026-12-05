@@ -25,7 +25,7 @@
     "e2e-tests": "node scripts/e2e.cjs",
     "build": "node scripts/build-demo.cjs",
     "deploy:demo": "npm run build && gh-pages -d demo-dist --nojekyll --remove \"{demo,src,node_modules}\"",
-    "start": "browser-sync start --server . --startPath /demo/ --no-open --no-ui --no-notify"
+    "start": "browser-sync start --server . --no-open --no-ui --no-notify"
   },
   "devDependencies": {
     "browser-sync": "^3.0.4",

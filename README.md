@@ -22,7 +22,7 @@ Serve this repository over HTTP and import its module once:
 </script>
 ```
 
-For classic scripts, load `src/js/orgchart.js` followed by `src/js/orgchart-element.js`. The [46 English demos](demo/index.html) use this form. PNG export needs `window.html2canvas`; PDF additionally needs `window.jspdf.jsPDF`. See the [PDF demo](demo/export-chart-pdf.html) for the script order. The map demo uses external OpenLayers resources.
+For classic scripts, load `src/js/orgchart.js` followed by `src/js/orgchart-element.js`. The [46 English demos](index.html) use this form. PNG export needs `window.html2canvas`; PDF additionally needs `window.jspdf.jsPDF`. See the [PDF demo](demo/export-chart-pdf.html) for the script order. The map demo uses external OpenLayers resources.
 
 ## Package usage
 
@@ -51,7 +51,7 @@ See the [API reference](API.md) for all datasource formats, options, methods, re
 
 ## Development
 
-Use Node.js 24 and npm. Install with `npm ci`; `npm start` serves the demo explorer. Its searchable directory selects an interactive preview and the original example source; **Open demo** opens the standalone page and the URL hash links to the selected example. No build is needed for either the library or the demos.
+Use Node.js 24 and npm. Install with `npm ci`; `npm start` serves the demo explorer at [http://localhost:3000/](http://localhost:3000/) by default. Its searchable directory selects an interactive preview and the original example source. The example title and summary appear above the preview instead of being repeated inside it. The sidebar search placeholder includes the total number of examples. The header identifies the implementation as **Web Components** and uses a 64-pixel logo on desktop and a compact 30-pixel logo on narrow screens. A colored bar marks the selected example in the directory. Use the button at the left of the header to collapse or expand the directory. On narrow screens the directory starts closed and closes after you choose an example. The URL hash links directly to the selected example. No build is needed for either the library or the demos.
 
 | Command | Coverage |
 | --- | --- |
