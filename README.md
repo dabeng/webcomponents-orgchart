@@ -1,4 +1,8 @@
+![OrgChart Web Components](./cover.jpg)
+
 # OrgChart Web Components 2.0.0
+
+[English](README.md) | [简体中文](README.zh-cn.md) | [繁體中文](README.zh-tw.md)
 
 `<org-chart>` is a native JavaScript custom element backed by the MIT-licensed OrgChart 8.0.0 DOM engine. It uses the original chart markup and stylesheet in light DOM, so node templates, selectors, CSS variables, keyboard interactions and bubbling events work as in the original. No jQuery, TypeScript, polyfill or build step is required.
 
