@@ -1,6 +1,6 @@
 {
   "name": "@dabeng/webcomponents-orgchart",
-  "version": "2.0.0",
+  "version": "8.0.0",
   "description": "Native OrgChart as a light DOM web component.",
   "type": "commonjs",
   "main": "./src/orgchart-webcomponents.js",

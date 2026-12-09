@@ -10,8 +10,9 @@ The following contracts are shared with the OrgChart 8.0.0 controller. In the co
   'collapsed': true, // By default, the children nodes of current node is hidden.
   'className': 'top-level', // It's a optional property
   // which will be used as className attribute of node.
-  'nodeTitle': 'name', // This property is used to retrieve â€œtitleâ€ value in datasource
-  'nodeContent': 'title',// This property is used to retrieve "content" value in datasource
+  // Set nodeTitle and nodeContent in the chart options, not on the node record.
+  'name': 'Lao Lao',
+  'title': 'Director',
   'children': [ // The property stands for nested nodes.
     { 'name': 'Bo Miao', 'title': 'department manager' },
     { 'name': 'Su Miao', 'title': 'department manager',
@@ -340,7 +341,7 @@ The standalone script groups implementation methods by lifecycle, minimap, viewp
 | `oc.removeNodes(node)` | Rendered `.node` to remove. | Removes the node and its descendants; no return value. |
 | `oc.getHierarchy(includeNodeData)` | Optional boolean, default `false`. | Returns a hierarchy object for tree sources or grouped arrays for family sources; returns an error string when the chart or required node ids are unavailable. |
 | `oc.getFlatDatasource()` | None. | Returns node data as flat records with current parent_id references, null for roots, and generated family_id values for grouped family sources. Validation errors match getHierarchy(). |
-| `oc.getNodeState(node, relation)` | Rendered `.node`; `relation` is `parent`, `children`, or `siblings`. | Returns `{ exist, visible }`. |
+| `oc.getNodeState(node, relation?)` | Rendered `.node`; `relation` is `parent`, `children`, or `siblings`. Omit it to query the node itself. | Returns `{ exist, visible }` for the current chart, not a server-side relation or whether the node is inside the viewport. |
 | `oc.getParent(node)` | Rendered `.node`. | Returns its parent `.node`, or `null`. |
 | `oc.getChildren(node)`<br>`oc.getSiblings(node)` | Rendered `.node`. | Returns an array of direct child or sibling `.node` elements. |
 | `oc.getRelatedNodes(node, relation)` | Rendered `.node`; `relation` is `parent`, `children`, or `siblings`. | Equivalent generalized query; parent returns a node or `null`, other relations return arrays. |
