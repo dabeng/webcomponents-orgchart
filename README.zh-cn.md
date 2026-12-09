@@ -68,121 +68,121 @@ npm start
 - **示例站点：**`npm run build` 将静态站点输出到 `demo-dist/`。有 `origin` 推送权限时，可用 `npm run deploy:demo` 构建并发布到 `gh-pages`，不会切换当前分支。首次推送后，在 **Settings → Pages → Deploy from a branch** 中选择 **gh-pages / (root)**。
 - **npm 包：**在 npm 的 GitHub Actions **Trusted Publisher** 中指定 `dabeng/webcomponents-orgchart` 和工作流 `publish.yaml`，无需配置 npm 令牌。包尚不存在时，有权限的维护者可先用 `npm publish --access public` 发布首版。在干净的发布分支运行 `npm version patch`（或 `minor`、`major`），再执行 `git push --follow-tags`。工作流会校验 `vX.Y.Z` 标签、运行 `npm test` 并发布带来源证明的包。部署示例不会发布 npm 包。
 
-## [在线示例](https://dabeng.github.io/webcomponents-orgchart/demo/)
+## [在线示例](https://dabeng.github.io/webcomponents-orgchart/)
 
-- [渲染包含 10,000 个节点的组织图](https://dabeng.github.io/webcomponents-orgchart/demo/#10000-nodes)
+- [渲染包含 10,000 个节点的组织图](https://dabeng.github.io/webcomponents-orgchart/#10000-nodes)
 
 ![渲染包含 10,000 个节点的组织图](https://dabeng.github.io/OrgChart/img/10000-nodes.png)
 
-- [用 HTML 列表生成组织图](https://dabeng.github.io/webcomponents-orgchart/demo/#ul-datasource)
+- [用 HTML 列表生成组织图](https://dabeng.github.io/webcomponents-orgchart/#ul-datasource)
 
-- [用本地 JSON 生成组织图](https://dabeng.github.io/webcomponents-orgchart/demo/#local-datasource)
+- [用本地 JSON 生成组织图](https://dabeng.github.io/webcomponents-orgchart/#local-datasource)
 
-- [载入带 `parent_id` 的扁平记录](https://dabeng.github.io/webcomponents-orgchart/demo/#flat-datasource)
+- [载入带 `parent_id` 的扁平记录](https://dabeng.github.io/webcomponents-orgchart/#flat-datasource)
 
 直接把记录数组赋给 `data`。非空数组必须有且只有一个根，根的 `parent_id` 省略或设为 `null`。
 
-- [平移和缩放组织图](https://dabeng.github.io/webcomponents-orgchart/demo/#pan-zoom)
+- [平移和缩放组织图](https://dabeng.github.io/webcomponents-orgchart/#pan-zoom)
 
-- [从下到上绘制](https://dabeng.github.io/webcomponents-orgchart/demo/#bottom2top)
+- [从下到上绘制](https://dabeng.github.io/webcomponents-orgchart/#bottom2top)
 
 默认从上到下（`t2b`）；用 `direction: 'b2t'` 反转方向。
 
-- [从左到右绘制](https://dabeng.github.io/webcomponents-orgchart/demo/#left2right)
+- [从左到右绘制](https://dabeng.github.io/webcomponents-orgchart/#left2right)
 
-- [从右到左绘制](https://dabeng.github.io/webcomponents-orgchart/demo/#right2left)
+- [从右到左绘制](https://dabeng.github.io/webcomponents-orgchart/#right2left)
 
-- [分别展开和折叠左右同级节点](https://dabeng.github.io/webcomponents-orgchart/demo/#toggle-sibs-resp)
+- [分别展开和折叠左右同级节点](https://dabeng.github.io/webcomponents-orgchart/#toggle-sibs-resp)
 
-- [从远程数据源获取完整层级](https://dabeng.github.io/webcomponents-orgchart/demo/#ajax-datasource)
+- [从远程数据源获取完整层级](https://dabeng.github.io/webcomponents-orgchart/#ajax-datasource)
 
-- [按需加载关联节点](https://dabeng.github.io/webcomponents-orgchart/demo/#ondemand-loading-data)
+- [按需加载关联节点](https://dabeng.github.io/webcomponents-orgchart/#ondemand-loading-data)
 
 ![按需加载关联节点](https://dabeng.github.io/OrgChart/img/ondemand-loading-data.gif)
 
 请求按钮和数据请求由应用负责。用 `addChildren()` 或 `addAncestors()` 合入结果；内置展开和折叠控件只反映已加载的关系。
 
-- [用 `createNode` 自定义节点](https://dabeng.github.io/webcomponents-orgchart/demo/#option-createNode)
+- [用 `createNode` 自定义节点](https://dabeng.github.io/webcomponents-orgchart/#option-createNode)
 
-- [将组织图导出为 PNG](https://dabeng.github.io/webcomponents-orgchart/demo/#export-chart)
+- [将组织图导出为 PNG](https://dabeng.github.io/webcomponents-orgchart/#export-chart)
 
 导出前加载 [html2canvas](https://github.com/niklasvh/html2canvas)，可设置 `exportButton: true`，也可调用 `oc.export()`。
 
-- [导出带头像的组织图](https://dabeng.github.io/webcomponents-orgchart/demo/#export-chart-with-pictures)
+- [导出带头像的组织图](https://dabeng.github.io/webcomponents-orgchart/#export-chart-with-pictures)
 
 ![导出带头像的组织图](https://dabeng.github.io/OrgChart/img/export-chart-with-pictures.png)
 
 头像跨域时，在图片上设置 `crossorigin="anonymous"`，图片服务器也需要通过 CORS 允许该请求。
 
-- [将组织图导出为 PDF](https://dabeng.github.io/webcomponents-orgchart/demo/#export-chart-pdf)
+- [将组织图导出为 PDF](https://dabeng.github.io/webcomponents-orgchart/#export-chart-pdf)
 
 除 html2canvas 外还需加载 [jsPDF](https://github.com/parallax/jsPDF)，并设置 `exportFileextension: 'pdf'`。
 
-- [将组织图与 OpenLayers 地图联动](https://dabeng.github.io/webcomponents-orgchart/demo/#integrate-map)
+- [将组织图与 OpenLayers 地图联动](https://dabeng.github.io/webcomponents-orgchart/#integrate-map)
 
-- [交互式添加和删除节点](https://dabeng.github.io/webcomponents-orgchart/demo/#edit-chart)
+- [交互式添加和删除节点](https://dabeng.github.io/webcomponents-orgchart/#edit-chart)
 
 用 `addParent()`、`addSiblings()`、`addChildren()` 和 `removeNodes()` 编辑已加载的节点。
 
-- [编辑横向与纵向混排的组织图](https://dabeng.github.io/webcomponents-orgchart/demo/#edit-hybrid-chart)
+- [编辑横向与纵向混排的组织图](https://dabeng.github.io/webcomponents-orgchart/#edit-hybrid-chart)
 
-- [拖放节点以调整汇报关系](https://dabeng.github.io/webcomponents-orgchart/demo/#drag-drop)
+- [拖放节点以调整汇报关系](https://dabeng.github.io/webcomponents-orgchart/#drag-drop)
 
 启用 `draggable`，再用 `dropCriteria` 排除不允许的目标。
 
-- [用 `getHierarchy()` 保存当前层级](https://dabeng.github.io/webcomponents-orgchart/demo/#get-hierarchy)
+- [用 `getHierarchy()` 保存当前层级](https://dabeng.github.io/webcomponents-orgchart/#get-hierarchy)
 
 传入 `true` 可获取完整节点数据，而不只是 ID 和子节点。
 
-- [将当前层级保存为扁平记录](https://dabeng.github.io/webcomponents-orgchart/demo/#get-flat-datasource)
+- [将当前层级保存为扁平记录](https://dabeng.github.io/webcomponents-orgchart/#get-flat-datasource)
 
-- [用 CSS 类给节点分类着色](https://dabeng.github.io/webcomponents-orgchart/demo/#color-coded)
+- [用 CSS 类给节点分类着色](https://dabeng.github.io/webcomponents-orgchart/#color-coded)
 
-- [从指定层级改为垂直布局](https://dabeng.github.io/webcomponents-orgchart/demo/#vertical-level)
+- [从指定层级改为垂直布局](https://dabeng.github.io/webcomponents-orgchart/#vertical-level)
 
 用 `verticalLevel` 指定垂直布局的起始层级。在这些层级中，垂直布局优先于紧凑布局。
 
-- [初始折叠指定分支](https://dabeng.github.io/webcomponents-orgchart/demo/#default-collapsed)
+- [初始折叠指定分支](https://dabeng.github.io/webcomponents-orgchart/#default-collapsed)
 
 在需要初始隐藏子节点的父节点上设置 `collapsed: true`。
 
-- [将后代节点展开到指定深度](https://dabeng.github.io/webcomponents-orgchart/demo/#expand-to-given-depth)
+- [将后代节点展开到指定深度](https://dabeng.github.io/webcomponents-orgchart/#expand-to-given-depth)
 
-- [用新数据或选项刷新组织图](https://dabeng.github.io/webcomponents-orgchart/demo/#reload-data)
+- [用新数据或选项刷新组织图](https://dabeng.github.io/webcomponents-orgchart/#reload-data)
 
 给现有元素赋予新的 `data`，或调用 `init({ data, ...options })`。
 
-- [使用自定义节点模板](https://dabeng.github.io/webcomponents-orgchart/demo/#custom-template)
+- [使用自定义节点模板](https://dabeng.github.io/webcomponents-orgchart/#custom-template)
 
-- [将节点放在特定层级](https://dabeng.github.io/webcomponents-orgchart/demo/#level-offset)
+- [将节点放在特定层级](https://dabeng.github.io/webcomponents-orgchart/#level-offset)
 
 ![将节点放在特定层级](https://dabeng.github.io/OrgChart/img/level-offset.png)
 
 示例结合自定义 `levelOffset` 字段、`createNode` 回调和 CSS 变量；`levelOffset` 不是内置选项。
 
-- [设置不同的节点宽度](https://dabeng.github.io/webcomponents-orgchart/demo/#nodes-of-different-widths)
+- [设置不同的节点宽度](https://dabeng.github.io/webcomponents-orgchart/#nodes-of-different-widths)
 
 ![设置不同的节点宽度](https://dabeng.github.io/OrgChart/img/nodes-of-different-widths.png)
 
-- [让组织图适应窄屏](https://dabeng.github.io/webcomponents-orgchart/demo/#responsive-design)
+- [让组织图适应窄屏](https://dabeng.github.io/webcomponents-orgchart/#responsive-design)
 
-- [在混合布局中拖放节点](https://dabeng.github.io/webcomponents-orgchart/demo/#drag-drop-hybrid-chart)
+- [在混合布局中拖放节点](https://dabeng.github.io/webcomponents-orgchart/#drag-drop-hybrid-chart)
 
-- [只垂直排列选定的分支](https://dabeng.github.io/webcomponents-orgchart/demo/#data-prop-hybrid)
+- [只垂直排列选定的分支](https://dabeng.github.io/webcomponents-orgchart/#data-prop-hybrid)
 
 ![只垂直排列选定的分支](https://dabeng.github.io/OrgChart/img/data-prop-hybrid.png)
 
 在节点上设置 `hybrid: true`，让该分支的后代垂直排列。
 
-- [用 Font Awesome 替换内置图标](https://dabeng.github.io/webcomponents-orgchart/demo/#custom-icons)
+- [用 Font Awesome 替换内置图标](https://dabeng.github.io/webcomponents-orgchart/#custom-icons)
 
-- [紧凑排列含有大量子节点的分支](https://dabeng.github.io/webcomponents-orgchart/demo/#data-prop-compact)
+- [紧凑排列含有大量子节点的分支](https://dabeng.github.io/webcomponents-orgchart/#data-prop-compact)
 
 ![紧凑排列含有大量子节点的分支](https://dabeng.github.io/OrgChart/img/data-prop-compact.png)
 
 在节点上设置 `compact: true`，让该分支紧凑排列。紧凑分支的编辑或拖放可能替换 DOM 节点，操作后请重新查询。
 
-- [绘制包含配偶分组的家谱](https://dabeng.github.io/webcomponents-orgchart/demo/#family-tree)
+- [绘制包含配偶分组的家谱](https://dabeng.github.io/webcomponents-orgchart/#family-tree)
 
 ![绘制包含配偶分组的家谱](https://dabeng.github.io/OrgChart/img/family-tree.png)
 
@@ -200,35 +200,35 @@ oc.data = [
 ];
 ```
 
-- [从扁平记录构建同一棵家谱树](https://dabeng.github.io/webcomponents-orgchart/demo/#family-tree-with-flat-datasource)
+- [从扁平记录构建同一棵家谱树](https://dabeng.github.io/webcomponents-orgchart/#family-tree-with-flat-datasource)
 
 示例先按 `family_id` 分组，再按 `parent_id` 接入对应成员，最后渲染。组件不会自动根据 `family_id` 解析家谱。
 
-- [在家谱中显示自定义属性标签](https://dabeng.github.io/webcomponents-orgchart/demo/#familytree-custom-properties)
+- [在家谱中显示自定义属性标签](https://dabeng.github.io/webcomponents-orgchart/#familytree-custom-properties)
 
 ![在家谱中显示自定义属性标签](https://dabeng.github.io/OrgChart/img/familytree-custom-properties.png)
 
-- [用小地图浏览组织图](https://dabeng.github.io/webcomponents-orgchart/demo/#minimap)
+- [用小地图浏览组织图](https://dabeng.github.io/webcomponents-orgchart/#minimap)
 
 ![用小地图浏览组织图](https://dabeng.github.io/OrgChart/img/minimap.png)
 
 启用 `minimap` 后，可以拖动视口框平移，也可以在小地图上滚动鼠标滚轮缩放。
 
-- [将选中的节点居中显示](https://dabeng.github.io/webcomponents-orgchart/demo/#center-on-selected-node)
+- [将选中的节点居中显示](https://dabeng.github.io/webcomponents-orgchart/#center-on-selected-node)
 
-- [按名称筛选节点](https://dabeng.github.io/webcomponents-orgchart/demo/#filter-node)
+- [按名称筛选节点](https://dabeng.github.io/webcomponents-orgchart/#filter-node)
 
-- [突出显示汇报路径](https://dabeng.github.io/webcomponents-orgchart/demo/#report-path)
+- [突出显示汇报路径](https://dabeng.github.io/webcomponents-orgchart/#report-path)
 
-- [突出显示父、子或同级节点](https://dabeng.github.io/webcomponents-orgchart/demo/#get-related-nodes)
+- [突出显示父、子或同级节点](https://dabeng.github.io/webcomponents-orgchart/#get-related-nodes)
 
-- [搭配混合布局、展开深度、同级切换与导航](https://dabeng.github.io/webcomponents-orgchart/demo/#options-hybrid-navigation)
+- [搭配混合布局、展开深度、同级切换与导航](https://dabeng.github.io/webcomponents-orgchart/#options-hybrid-navigation)
 
-- [搭配紧凑布局、拖放规则、平移和缩放](https://dabeng.github.io/webcomponents-orgchart/demo/#options-compact-drag)
+- [搭配紧凑布局、拖放规则、平移和缩放](https://dabeng.github.io/webcomponents-orgchart/#options-compact-drag)
 
-- [搭配横向布局、自定义字段、模板和图标](https://dabeng.github.io/webcomponents-orgchart/demo/#options-horizontal-template)
+- [搭配横向布局、自定义字段、模板和图标](https://dabeng.github.io/webcomponents-orgchart/#options-horizontal-template)
 
-- [搭配自下而上布局、导航与 PDF 导出](https://dabeng.github.io/webcomponents-orgchart/demo/#options-export-navigation)
+- [搭配自下而上布局、导航与 PDF 导出](https://dabeng.github.io/webcomponents-orgchart/#options-export-navigation)
 
 ### 在本地运行示例
 

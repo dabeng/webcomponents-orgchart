@@ -68,121 +68,121 @@ Browser tests need Chrome. If npm skipped browser downloads, run `npx puppeteer 
 - **Demos:** `npm run build` assembles the static site in `demo-dist/`. With push access to `origin`, `npm run deploy:demo` builds and publishes it to `gh-pages` without switching branches. After the first push, set **Settings → Pages → Deploy from a branch → gh-pages / (root)**.
 - **npm:** Configure the package's GitHub Actions **Trusted Publisher** for `dabeng/webcomponents-orgchart`, workflow `publish.yaml`; no npm token secret is needed. If the package does not exist yet, an authorized maintainer can bootstrap it with `npm publish --access public`. On a clean release branch, run `npm version patch` (or `minor` / `major`), then `git push --follow-tags`. The workflow checks the `vX.Y.Z` tag, runs `npm test` and publishes with provenance. Deploying demos does not publish the package.
 
-## [Demos](https://dabeng.github.io/webcomponents-orgchart/demo/)
+## [Demos](https://dabeng.github.io/webcomponents-orgchart/)
 
-- [Render a chart with 10,000 nodes](https://dabeng.github.io/webcomponents-orgchart/demo/#10000-nodes)
+- [Render a chart with 10,000 nodes](https://dabeng.github.io/webcomponents-orgchart/#10000-nodes)
 
 ![Render a chart with 10,000 nodes](https://dabeng.github.io/OrgChart/img/10000-nodes.png)
 
-- [Build a chart from an HTML list](https://dabeng.github.io/webcomponents-orgchart/demo/#ul-datasource)
+- [Build a chart from an HTML list](https://dabeng.github.io/webcomponents-orgchart/#ul-datasource)
 
-- [Build a chart from local JSON](https://dabeng.github.io/webcomponents-orgchart/demo/#local-datasource)
+- [Build a chart from local JSON](https://dabeng.github.io/webcomponents-orgchart/#local-datasource)
 
-- [Load flat records with `parent_id`](https://dabeng.github.io/webcomponents-orgchart/demo/#flat-datasource)
+- [Load flat records with `parent_id`](https://dabeng.github.io/webcomponents-orgchart/#flat-datasource)
 
 Assign the rows directly to `data`. A nonempty array must have one root; its `parent_id` is `null` or omitted.
 
-- [Pan and zoom the chart](https://dabeng.github.io/webcomponents-orgchart/demo/#pan-zoom)
+- [Pan and zoom the chart](https://dabeng.github.io/webcomponents-orgchart/#pan-zoom)
 
-- [Draw the chart from bottom to top](https://dabeng.github.io/webcomponents-orgchart/demo/#bottom2top)
+- [Draw the chart from bottom to top](https://dabeng.github.io/webcomponents-orgchart/#bottom2top)
 
 Top to bottom (`t2b`) is the default; use `direction: 'b2t'` to reverse it.
 
-- [Draw the chart from left to right](https://dabeng.github.io/webcomponents-orgchart/demo/#left2right)
+- [Draw the chart from left to right](https://dabeng.github.io/webcomponents-orgchart/#left2right)
 
-- [Draw the chart from right to left](https://dabeng.github.io/webcomponents-orgchart/demo/#right2left)
+- [Draw the chart from right to left](https://dabeng.github.io/webcomponents-orgchart/#right2left)
 
-- [Toggle left and right siblings independently](https://dabeng.github.io/webcomponents-orgchart/demo/#toggle-sibs-resp)
+- [Toggle left and right siblings independently](https://dabeng.github.io/webcomponents-orgchart/#toggle-sibs-resp)
 
-- [Fetch the entire hierarchy from a remote source](https://dabeng.github.io/webcomponents-orgchart/demo/#ajax-datasource)
+- [Fetch the entire hierarchy from a remote source](https://dabeng.github.io/webcomponents-orgchart/#ajax-datasource)
 
-- [Load relatives on demand](https://dabeng.github.io/webcomponents-orgchart/demo/#ondemand-loading-data)
+- [Load relatives on demand](https://dabeng.github.io/webcomponents-orgchart/#ondemand-loading-data)
 
 ![Load relatives on demand](https://dabeng.github.io/OrgChart/img/ondemand-loading-data.gif)
 
 Application code owns the request buttons and fetches the data. Insert the result with `addChildren()` or `addAncestors()`; built-in expand/collapse controls only reflect loaded relations.
 
-- [Customize a node with `createNode`](https://dabeng.github.io/webcomponents-orgchart/demo/#option-createNode)
+- [Customize a node with `createNode`](https://dabeng.github.io/webcomponents-orgchart/#option-createNode)
 
-- [Export the chart as PNG](https://dabeng.github.io/webcomponents-orgchart/demo/#export-chart)
+- [Export the chart as PNG](https://dabeng.github.io/webcomponents-orgchart/#export-chart)
 
 Load [html2canvas](https://github.com/niklasvh/html2canvas) before exporting. Use `exportButton: true` or call `oc.export()`.
 
-- [Export a chart containing portraits](https://dabeng.github.io/webcomponents-orgchart/demo/#export-chart-with-pictures)
+- [Export a chart containing portraits](https://dabeng.github.io/webcomponents-orgchart/#export-chart-with-pictures)
 
 ![Export a chart containing portraits](https://dabeng.github.io/OrgChart/img/export-chart-with-pictures.png)
 
 For cross-origin portraits, use `crossorigin="anonymous"` on the image and allow the request in the image server's CORS response.
 
-- [Export the chart as PDF](https://dabeng.github.io/webcomponents-orgchart/demo/#export-chart-pdf)
+- [Export the chart as PDF](https://dabeng.github.io/webcomponents-orgchart/#export-chart-pdf)
 
 Load [jsPDF](https://github.com/parallax/jsPDF) in addition to html2canvas and set `exportFileextension: 'pdf'`.
 
-- [Connect a chart to an OpenLayers map](https://dabeng.github.io/webcomponents-orgchart/demo/#integrate-map)
+- [Connect a chart to an OpenLayers map](https://dabeng.github.io/webcomponents-orgchart/#integrate-map)
 
-- [Add and remove nodes interactively](https://dabeng.github.io/webcomponents-orgchart/demo/#edit-chart)
+- [Add and remove nodes interactively](https://dabeng.github.io/webcomponents-orgchart/#edit-chart)
 
 Use `addParent()`, `addSiblings()`, `addChildren()` and `removeNodes()` to edit loaded nodes.
 
-- [Edit a chart with mixed horizontal and vertical branches](https://dabeng.github.io/webcomponents-orgchart/demo/#edit-hybrid-chart)
+- [Edit a chart with mixed horizontal and vertical branches](https://dabeng.github.io/webcomponents-orgchart/#edit-hybrid-chart)
 
-- [Change reporting lines by dragging nodes](https://dabeng.github.io/webcomponents-orgchart/demo/#drag-drop)
+- [Change reporting lines by dragging nodes](https://dabeng.github.io/webcomponents-orgchart/#drag-drop)
 
 Enable `draggable` and supply `dropCriteria` to reject specific targets.
 
-- [Save the current hierarchy with `getHierarchy()`](https://dabeng.github.io/webcomponents-orgchart/demo/#get-hierarchy)
+- [Save the current hierarchy with `getHierarchy()`](https://dabeng.github.io/webcomponents-orgchart/#get-hierarchy)
 
 Pass `true` to include node data, not just IDs and children.
 
-- [Save the current hierarchy as flat records](https://dabeng.github.io/webcomponents-orgchart/demo/#get-flat-datasource)
+- [Save the current hierarchy as flat records](https://dabeng.github.io/webcomponents-orgchart/#get-flat-datasource)
 
-- [Color-code nodes by CSS class](https://dabeng.github.io/webcomponents-orgchart/demo/#color-coded)
+- [Color-code nodes by CSS class](https://dabeng.github.io/webcomponents-orgchart/#color-coded)
 
-- [Switch to vertical layout from a given level](https://dabeng.github.io/webcomponents-orgchart/demo/#vertical-level)
+- [Switch to vertical layout from a given level](https://dabeng.github.io/webcomponents-orgchart/#vertical-level)
 
 Use `verticalLevel` to specify where vertical layout begins. It takes precedence over compact layout at those levels.
 
-- [Collapse selected branches initially](https://dabeng.github.io/webcomponents-orgchart/demo/#default-collapsed)
+- [Collapse selected branches initially](https://dabeng.github.io/webcomponents-orgchart/#default-collapsed)
 
 Set `collapsed: true` on the node whose children should start hidden.
 
-- [Expand descendants to a given depth](https://dabeng.github.io/webcomponents-orgchart/demo/#expand-to-given-depth)
+- [Expand descendants to a given depth](https://dabeng.github.io/webcomponents-orgchart/#expand-to-given-depth)
 
-- [Refresh the chart with new data or options](https://dabeng.github.io/webcomponents-orgchart/demo/#reload-data)
+- [Refresh the chart with new data or options](https://dabeng.github.io/webcomponents-orgchart/#reload-data)
 
 Assign new `data` or call `init({ data, ...options })` on the existing element.
 
-- [Render a custom node template](https://dabeng.github.io/webcomponents-orgchart/demo/#custom-template)
+- [Render a custom node template](https://dabeng.github.io/webcomponents-orgchart/#custom-template)
 
-- [Place a node at a specific level](https://dabeng.github.io/webcomponents-orgchart/demo/#level-offset)
+- [Place a node at a specific level](https://dabeng.github.io/webcomponents-orgchart/#level-offset)
 
 ![Place a node at a specific level](https://dabeng.github.io/OrgChart/img/level-offset.png)
 
 This example uses a custom `levelOffset` field, the `createNode` callback and CSS variables; `levelOffset` is not a built-in chart option.
 
-- [Use different widths for individual nodes](https://dabeng.github.io/webcomponents-orgchart/demo/#nodes-of-different-widths)
+- [Use different widths for individual nodes](https://dabeng.github.io/webcomponents-orgchart/#nodes-of-different-widths)
 
 ![Use different widths for individual nodes](https://dabeng.github.io/OrgChart/img/nodes-of-different-widths.png)
 
-- [Adapt the chart to a narrow viewport](https://dabeng.github.io/webcomponents-orgchart/demo/#responsive-design)
+- [Adapt the chart to a narrow viewport](https://dabeng.github.io/webcomponents-orgchart/#responsive-design)
 
-- [Drag nodes in a hybrid chart](https://dabeng.github.io/webcomponents-orgchart/demo/#drag-drop-hybrid-chart)
+- [Drag nodes in a hybrid chart](https://dabeng.github.io/webcomponents-orgchart/#drag-drop-hybrid-chart)
 
-- [Arrange only selected branches vertically](https://dabeng.github.io/webcomponents-orgchart/demo/#data-prop-hybrid)
+- [Arrange only selected branches vertically](https://dabeng.github.io/webcomponents-orgchart/#data-prop-hybrid)
 
 ![Arrange only selected branches vertically](https://dabeng.github.io/OrgChart/img/data-prop-hybrid.png)
 
 Set `hybrid: true` on a node to arrange its descendants vertically.
 
-- [Replace built-in icons with Font Awesome](https://dabeng.github.io/webcomponents-orgchart/demo/#custom-icons)
+- [Replace built-in icons with Font Awesome](https://dabeng.github.io/webcomponents-orgchart/#custom-icons)
 
-- [Pack a branch with many children into a compact layout](https://dabeng.github.io/webcomponents-orgchart/demo/#data-prop-compact)
+- [Pack a branch with many children into a compact layout](https://dabeng.github.io/webcomponents-orgchart/#data-prop-compact)
 
 ![Pack a branch with many children into a compact layout](https://dabeng.github.io/OrgChart/img/data-prop-compact.png)
 
 Set `compact: true` on a node to pack that branch. Compact editing and dragging can replace rendered nodes; query them again after the edit.
 
-- [Draw a family tree with spouse groups](https://dabeng.github.io/webcomponents-orgchart/demo/#family-tree)
+- [Draw a family tree with spouse groups](https://dabeng.github.io/webcomponents-orgchart/#family-tree)
 
 ![Draw a family tree with spouse groups](https://dabeng.github.io/OrgChart/img/family-tree.png)
 
@@ -200,35 +200,35 @@ oc.data = [
 ];
 ```
 
-- [Build the same family tree from flat records](https://dabeng.github.io/webcomponents-orgchart/demo/#family-tree-with-flat-datasource)
+- [Build the same family tree from flat records](https://dabeng.github.io/webcomponents-orgchart/#family-tree-with-flat-datasource)
 
 The demo groups rows by `family_id` and attaches groups by `parent_id` before rendering. `family_id` alone is not a built-in input format.
 
-- [Add custom property tags to a family tree](https://dabeng.github.io/webcomponents-orgchart/demo/#familytree-custom-properties)
+- [Add custom property tags to a family tree](https://dabeng.github.io/webcomponents-orgchart/#familytree-custom-properties)
 
 ![Add custom property tags to a family tree](https://dabeng.github.io/OrgChart/img/familytree-custom-properties.png)
 
-- [Navigate the chart with a minimap](https://dabeng.github.io/webcomponents-orgchart/demo/#minimap)
+- [Navigate the chart with a minimap](https://dabeng.github.io/webcomponents-orgchart/#minimap)
 
 ![Navigate the chart with a minimap](https://dabeng.github.io/OrgChart/img/minimap.png)
 
 Enable `minimap`, then drag the viewport rectangle to pan or use the wheel over the preview to zoom.
 
-- [Center the chart on the selected node](https://dabeng.github.io/webcomponents-orgchart/demo/#center-on-selected-node)
+- [Center the chart on the selected node](https://dabeng.github.io/webcomponents-orgchart/#center-on-selected-node)
 
-- [Filter the chart by node name](https://dabeng.github.io/webcomponents-orgchart/demo/#filter-node)
+- [Filter the chart by node name](https://dabeng.github.io/webcomponents-orgchart/#filter-node)
 
-- [Highlight a reporting path](https://dabeng.github.io/webcomponents-orgchart/demo/#report-path)
+- [Highlight a reporting path](https://dabeng.github.io/webcomponents-orgchart/#report-path)
 
-- [Highlight parents, children or siblings](https://dabeng.github.io/webcomponents-orgchart/demo/#get-related-nodes)
+- [Highlight parents, children or siblings](https://dabeng.github.io/webcomponents-orgchart/#get-related-nodes)
 
-- [Combine hybrid layout, depth, sibling toggles and navigation](https://dabeng.github.io/webcomponents-orgchart/demo/#options-hybrid-navigation)
+- [Combine hybrid layout, depth, sibling toggles and navigation](https://dabeng.github.io/webcomponents-orgchart/#options-hybrid-navigation)
 
-- [Combine compact layout, drop rules, pan and zoom](https://dabeng.github.io/webcomponents-orgchart/demo/#options-compact-drag)
+- [Combine compact layout, drop rules, pan and zoom](https://dabeng.github.io/webcomponents-orgchart/#options-compact-drag)
 
-- [Combine horizontal layout, custom fields, templates and icons](https://dabeng.github.io/webcomponents-orgchart/demo/#options-horizontal-template)
+- [Combine horizontal layout, custom fields, templates and icons](https://dabeng.github.io/webcomponents-orgchart/#options-horizontal-template)
 
-- [Combine bottom-to-top layout, navigation and PDF export](https://dabeng.github.io/webcomponents-orgchart/demo/#options-export-navigation)
+- [Combine bottom-to-top layout, navigation and PDF export](https://dabeng.github.io/webcomponents-orgchart/#options-export-navigation)
 
 ### How to start up demos locally
 
