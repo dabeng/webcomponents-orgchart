@@ -1,6 +1,6 @@
 ![OrgChart Web Components](./cover.jpg)
 
-# OrgChart Web Components
+# OrgChart Web Components [![许可证：MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE) [![npm 版本](https://img.shields.io/npm/v/@dabeng/webcomponents-orgchart)](https://www.npmjs.com/package/@dabeng/webcomponents-orgchart)
 
 [繁體中文](./README.zh-tw.md) | [English](./README.md)
 
