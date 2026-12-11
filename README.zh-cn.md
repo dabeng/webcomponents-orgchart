@@ -6,7 +6,7 @@
 
 `<org-chart>` 可以把组织数据绘制成交互式组织架构图。它是 OrgChart 8.0.0 的原生 JavaScript 自定义元素，采用 MIT 许可证，不依赖 jQuery 或 TypeScript，也不需要构建。
 
-**其他版本：** [原生 JavaScript](https://dabeng.github.io/orgchartjs/) · [原生 TypeScript](https://github.com/dabeng/OrgChart) · [Vue.js](https://dabeng.github.io/vue-orgchart/) · [Angular](https://dabeng.github.io/angular-orgchart/) · [React](https://dabeng.github.io/react-orgchart/)
+**其他版本：** [原生 JavaScript](https://github.com/dabeng/orgchartjs) · [原生 TypeScript](https://github.com/dabeng/OrgChart) · [Vue.js](https://github.com/dabeng/vue-orgchart) · [Angular](https://github.com/dabeng/angular-orgchart) · [React](https://github.com/dabeng/react-orgchart)
 
 ## 前言
 

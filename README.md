@@ -6,7 +6,7 @@
 
 `<org-chart>` draws an interactive organization chart from your data. It is the native JavaScript custom element for the MIT-licensed OrgChart 8.0.0 engine. No jQuery, TypeScript or build step is required.
 
-**Other versions:** [Vanilla JavaScript](https://dabeng.github.io/orgchartjs/) · [Vanilla TypeScript](https://github.com/dabeng/OrgChart) · [Vue.js](https://dabeng.github.io/vue-orgchart/) · [Angular](https://dabeng.github.io/angular-orgchart/) · [React](https://dabeng.github.io/react-orgchart/)
+**Other versions:** [Vanilla JavaScript](https://github.com/dabeng/orgchartjs) · [Vanilla TypeScript](https://github.com/dabeng/OrgChart) · [Vue.js](https://github.com/dabeng/vue-orgchart) · [Angular](https://github.com/dabeng/angular-orgchart) · [React](https://github.com/dabeng/react-orgchart)
 
 ## Foreword
 
