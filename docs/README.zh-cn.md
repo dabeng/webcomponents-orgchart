@@ -8,7 +8,7 @@
 
 **其他版本：** [原生 JavaScript](https://github.com/dabeng/orgchartjs) · [原生 TypeScript](https://github.com/dabeng/OrgChart) · [Vue.js](https://github.com/dabeng/vue-orgchart) · [Angular](https://github.com/dabeng/angular-orgchart) · [React](https://github.com/dabeng/react-orgchart)
 
-[使用文档](https://dabeng.github.io/webcomponents-orgchart/demo/docs/zh-cn/) · [Markdown](./README.zh-cn.md) · [示例站点](https://dabeng.github.io/webcomponents-orgchart/)
+[使用文档](https://dabeng.github.io/webcomponents-orgchart/docs/zh-cn/) · [Markdown](./README.zh-cn.md) · [示例站点](https://dabeng.github.io/webcomponents-orgchart/)
 
 ## 9.0.0
 

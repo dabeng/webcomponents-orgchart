@@ -17,6 +17,6 @@
 - 在 `<org-chart>` 設定 `data`，並監聽元素的 DOM 事件。
 - 儲存樹狀資料，或用 `getGraph()` 取得含收合關係的完整圖資料；可將目前可見的圖表匯出為 PNG 或 PDF。
 
-## [線上文件](https://dabeng.github.io/webcomponents-orgchart/demo/docs/zh-tw/)
+## [線上文件](https://dabeng.github.io/webcomponents-orgchart/docs/zh-tw/)
 
 ## [線上範例](https://dabeng.github.io/webcomponents-orgchart/)

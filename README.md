@@ -17,6 +17,6 @@ OrgChart 9.0.0 for the `<org-chart>` custom element.
 - Set `data` on `<org-chart>` and listen for DOM events on the element.
 - Save tree data or the complete reporting graph with `getGraph()`. Export the visible chart as PNG or PDF.
 
-## [Docs](https://dabeng.github.io/webcomponents-orgchart/demo/docs/)
+## [Docs](https://dabeng.github.io/webcomponents-orgchart/docs/)
 
 ## [Demos](https://dabeng.github.io/webcomponents-orgchart/)

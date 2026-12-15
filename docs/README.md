@@ -8,7 +8,7 @@
 
 **Other versions:** [Vanilla JavaScript](https://github.com/dabeng/orgchartjs) · [Vanilla TypeScript](https://github.com/dabeng/OrgChart) · [Vue.js](https://github.com/dabeng/vue-orgchart) · [Angular](https://github.com/dabeng/angular-orgchart) · [React](https://github.com/dabeng/react-orgchart)
 
-[Documentation](https://dabeng.github.io/webcomponents-orgchart/demo/docs/) · [Markdown](./README.md) · [Demo gallery](https://dabeng.github.io/webcomponents-orgchart/)
+[Documentation](https://dabeng.github.io/webcomponents-orgchart/docs/) · [Markdown](./README.md) · [Demo gallery](https://dabeng.github.io/webcomponents-orgchart/)
 
 ## 9.0.0
 

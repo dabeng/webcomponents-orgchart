@@ -5,7 +5,7 @@ import MarkdownIt from 'markdown-it';
 
 const root = new URL('../', import.meta.url);
 const repository = 'https://github.com/dabeng/webcomponents-orgchart';
-const publishedDocs = 'https://dabeng.github.io/webcomponents-orgchart/demo/docs/';
+const publishedDocs = 'https://dabeng.github.io/webcomponents-orgchart/docs/';
 const markdown = new MarkdownIt({ html: true, linkify: true });
 const locales = [
   { lang: 'en', name: 'English', dir: '', file: 'README.md', title: 'Documentation',
@@ -30,7 +30,8 @@ function renderToc(entries, jump, firstItem = '') {
 
 for (const locale of locales) {
   const docs = locale.dir ? '../' : './';
-  const demos = `${docs}../`;
+  const site = `${docs}../`;
+  const demos = `${site}demo/`;
   const source = await readFile(new URL(`docs/${locale.file}`, root), 'utf8');
   const content = JSDOM.fragment(markdown.render(source));
   const document = content.ownerDocument;
@@ -97,7 +98,7 @@ for (const locale of locales) {
   <header class="site-header"><div class="topbar">
     <a class="brand" href="${docs}${locale.dir}"><img src="${demos}img/logo.png" alt="">Web Components OrgChart <span>${locale.title}</span></a>
     <nav class="site-links" aria-label="OrgChart">
-      <a href="${demos}">${locale.demos}</a><a href="${repository}">GitHub</a>
+      <a href="${site}">${locale.demos}</a><a href="${repository}">GitHub</a>
     </nav>
     <nav class="languages" aria-label="Language">${languages}</nav>
   </div></header>
