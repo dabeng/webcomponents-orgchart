@@ -25,4 +25,6 @@ jobs:
       - run: npx puppeteer browsers install chrome
       - run: npx cypress verify
       - run: npm test
+      - run: npm run build
+      - run: npm pack --dry-run
       - run: npm publish --provenance

@@ -66,4 +66,21 @@ describe('org-chart custom element', function () {
     assert.equal(host.destroy(), host);
     assert.equal(host.destroy(), host);
   });
+
+  it('updates one shared card and restores all reporting lines on reconnect', function () {
+    host.setAttribute('data-format', 'graph');
+    host.data = {
+      nodes: [{ id: 'a', name: 'Manager' }, { id: 'b', name: 'Lead' }, { id: 'c', name: 'Analyst' }],
+      edges: [{ from: 'a', to: 'c' }, { from: 'b', to: 'c', kind: 'project' }]
+    };
+    scripts.forEach(script => window.eval(script));
+    const card = host.querySelector('#c');
+    assert.equal(host.getParents(card).length, 2);
+    assert.equal(host.updateNode('c', { name: 'Senior analyst' }), card);
+    host.remove();
+    window.document.body.append(host);
+    assert.equal(host.querySelectorAll('#c').length, 1);
+    assert.equal(host.querySelector('#c .title').textContent, 'Senior analyst');
+    assert.equal(host.getEdges({ to: 'c' }).length, 2);
+  });
 });

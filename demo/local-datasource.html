@@ -6,13 +6,14 @@
   <link rel="icon" href="img/logo.png">
   <link rel="stylesheet" href="../src/orgchart-webcomponents.css">
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="theme-picker.js"></script>
 </head>
 <body>
   <section class="demo-notes">
     <h1>Local Datasource Demo</h1>
     <p>This demo builds the chart directly from a local JSON datasource embedded in the page.</p>
   </section>
-  <org-chart id="chart-container"></org-chart>
+  <org-chart id="chart-container" class="oc-grid-frame"></org-chart>
   <script src="../src/js/orgchart.js"></script>
   <script src="../src/js/orgchart-element.js"></script>
   <script type="text/javascript">
@@ -42,6 +43,17 @@
       'data' : datasource,
       'nodeContent': 'title'
     });
+
+    // Measure once, while every branch is open; folding changes the tree, not its paper.
+    const paper = oc.chart;
+    const frame = paper.parentElement;
+    const step = parseFloat(getComputedStyle(paper).getPropertyValue('--oc-grid-step'));
+    const { width, height } = paper.getBoundingClientRect();
+    paper.style.width = `${Math.ceil(width / step) * step}px`;
+    paper.style.height = `${Math.ceil(height / step) * step}px`;
+    new ResizeObserver(() => {
+      frame.scrollLeft = (frame.scrollWidth - frame.clientWidth) / 2;
+    }).observe(frame);
 
   });
   </script>
