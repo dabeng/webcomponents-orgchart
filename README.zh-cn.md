@@ -1,4 +1,4 @@
-![OrgChart Web Components](./cover.jpg)
+![OrgChart Web Components](./cover.png)
 
 # OrgChart Web Components [![许可证：MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE) [![npm 版本](https://img.shields.io/npm/v/@dabeng/webcomponents-orgchart)](https://www.npmjs.com/package/@dabeng/webcomponents-orgchart)
 
@@ -17,6 +17,6 @@
 - 给 `<org-chart>` 设置 `data`，在元素上监听 DOM 事件。
 - 保存树形数据，或用 `getGraph()` 取得含折叠关系的完整图数据；当前可见的图表可导出为 PNG 或 PDF。
 
-## [完整文档](./docs/README.zh-cn.md) · [在线文档](https://dabeng.github.io/webcomponents-orgchart/demo/docs/zh-cn/)
+## [在线文档](https://dabeng.github.io/webcomponents-orgchart/demo/docs/zh-cn/)
 
 ## [在线示例](https://dabeng.github.io/webcomponents-orgchart/)

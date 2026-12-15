@@ -22,7 +22,7 @@
     "src",
     "API.md",
     "README*.md",
-    "cover.jpg"
+    "cover.png"
   ],
   "scripts": {
     "test": "npm run test:types && npm run unit-tests && npm run integration-tests && npm run compatibility-tests && npm run e2e-tests",

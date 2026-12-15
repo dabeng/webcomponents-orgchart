@@ -1,4 +1,4 @@
-![OrgChart Web Components](./cover.jpg)
+![OrgChart Web Components](./cover.png)
 
 # OrgChart Web Components [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE) [![npm version](https://img.shields.io/npm/v/@dabeng/webcomponents-orgchart)](https://www.npmjs.com/package/@dabeng/webcomponents-orgchart)
 
@@ -17,6 +17,6 @@ OrgChart 9.0.0 for the `<org-chart>` custom element.
 - Set `data` on `<org-chart>` and listen for DOM events on the element.
 - Save tree data or the complete reporting graph with `getGraph()`. Export the visible chart as PNG or PDF.
 
-## [Documentation](./docs/README.md) · [Online documentation](https://dabeng.github.io/webcomponents-orgchart/demo/docs/)
+## [Docs](https://dabeng.github.io/webcomponents-orgchart/demo/docs/)
 
 ## [Demos](https://dabeng.github.io/webcomponents-orgchart/)

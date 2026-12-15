@@ -1,4 +1,4 @@
-![OrgChart Web Components](../cover.jpg)
+![OrgChart Web Components](../cover.png)
 
 # OrgChart Web Components [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](../LICENSE) [![npm version](https://img.shields.io/npm/v/@dabeng/webcomponents-orgchart)](https://www.npmjs.com/package/@dabeng/webcomponents-orgchart)
 
