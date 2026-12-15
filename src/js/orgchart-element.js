@@ -6,7 +6,8 @@
   const attributes = {
     direction: 'direction', 'visible-level': 'visibleLevel', 'node-title': 'nodeTitle',
     'node-content': 'nodeContent', 'chart-class': 'chartClass', pan: 'pan', zoom: 'zoom',
-    minimap: 'minimap', 'export-button': 'exportButton', 'toggle-siblings-resp': 'toggleSiblingsResp'
+    minimap: 'minimap', 'export-button': 'exportButton', 'toggle-siblings-resp': 'toggleSiblingsResp',
+    'data-format': 'dataFormat', 'sortable-siblings': 'sortableSiblings'
   };
 
   class OrgChartElement extends window.HTMLElement {
